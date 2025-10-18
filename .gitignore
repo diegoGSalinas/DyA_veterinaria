@@ -1,0 +1,26 @@
+**/target/
+# Archivos de empaquetado generados
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# IDE - NetBeans / VS Code
+.nbproject/
+nbproject/private/
+*.orig
+/nbbuild/
+/dist/
+/nbantext/
+/release/
+/build/
+.metadata
+.classpath
+.project
+.settings/
+.idea/
+
+# Logs y bases de datos locales
+*.log
+*.db
